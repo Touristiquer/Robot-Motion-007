@@ -2,7 +2,7 @@ package g4_server.exceptions;
 
 /**
  *
- * @author PA
+ * @author Romain Benedetti, Kevin Martin
  */
 public class MyDBException extends Exception {
 

@@ -2,7 +2,7 @@ package g4_client.wrk.leapMotion;
 
 
 /**
- * @author eggera
+ * @author Romain Benedetti, Kevin Martin
  * @version 1.0
  * @created 13-nov.-2023 13:34:37
  */
