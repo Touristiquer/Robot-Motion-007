@@ -8,7 +8,7 @@ import com.leapmotion.leap.Vector;
 import g4_client.wrk.Wrk;
 
 /**
- * @author MartinK
+ * @author Kevin Martin
  * @version 1.0
  * @created 13-nov.-2023 13:34:37
  */

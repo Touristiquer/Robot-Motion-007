@@ -13,7 +13,7 @@ import java.util.ArrayList;
  * de clients TCP. Elle implémente l'interface ItfServerTCPClientTCP et
  * s'exécute dans un thread séparé pour accepter les connexions entrantes.
  *
- * @author benedettir
+ * @author Romain Benedetti
  * @version 1.0
  * @created 13-nov.-2023 10:50:19
  */

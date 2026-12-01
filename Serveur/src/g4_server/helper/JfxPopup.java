@@ -11,7 +11,7 @@ import java.util.Optional;
 /**
  * Affichage de popups.
  *
- * @author P-A Mettraux
+ * @author Romain Benedetti, Kevin Martin
  */
 public class JfxPopup {
 

@@ -34,4 +34,4 @@ Les librairies ne sont pas incluses dans ce dépôt : JavaFX 17, EclipseLink, le
 
 ## Équipe
 
-Romain Benedetti et Kevin Martin, avec la contribution de C. Raposo e Silva.
+Romain Benedetti et Kevin Martin.

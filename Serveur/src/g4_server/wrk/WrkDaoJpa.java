@@ -17,7 +17,7 @@ import g4_server.beans.Identification;
  * comptes, lire un compte par identifiant, créer un nouvel identifiant et
  * supprimer un identifiant de la base de données.
  *
- * @author benedettir
+ * @author Romain Benedetti
  */
 public class WrkDaoJpa {
 

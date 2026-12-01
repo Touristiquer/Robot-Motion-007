@@ -25,7 +25,7 @@ import javax.xml.bind.annotation.XmlTransient;
 
 /**
  *
- * @author benedettir
+ * @author Romain Benedetti
  */
 @Entity
 @Table(name = "t_identification")

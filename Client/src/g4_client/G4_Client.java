@@ -15,7 +15,7 @@ import javafx.stage.Stage;
 
 /**
  *
- * @author MartinK
+ * @author Kevin Martin
  */
 public class G4_Client extends Application {
 

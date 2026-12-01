@@ -25,7 +25,7 @@ import javafx.scene.image.WritableImage;
 /**
  * FXML Controller class
  *
- * @author MartinK
+ * @author Kevin Martin
  */
 public class ItfviewController implements Initializable {
 

@@ -25,7 +25,7 @@ import javax.imageio.ImageIO;
  * et la coordination entre le serveur TCP, le robot, la base de données, le
  * module Phidget, et d'autres fonctionnalités.
  *
- * @author benedettir
+ * @author Romain Benedetti
  * @version 1.0
  * @created 13-nov.-2023 10:50:19
  */

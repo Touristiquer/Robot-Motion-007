@@ -4,7 +4,7 @@ import g4_server.exceptions.MyDBException;
 
 /**
  *
- * @author benedettir
+ * @author Romain Benedetti
  */
 public interface ICtrlIhm {
 

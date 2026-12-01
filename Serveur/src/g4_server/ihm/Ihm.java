@@ -2,7 +2,7 @@ package g4_server.ihm;
 
 /**
  *
- * @author benedettir
+ * @author Romain Benedetti
  */
 public class Ihm {
 

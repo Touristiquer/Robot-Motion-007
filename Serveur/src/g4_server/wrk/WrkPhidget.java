@@ -11,7 +11,7 @@ import javax.xml.bind.Marshaller.Listener;
  * La classe WrkPhidget gère la connexion avec les Phidgets RFID. Elle
  * implémente des listeners pour la détection et la perte de cartes RFID.
  *
- * @author benedettir
+ * @author Romain Benedetti
  * @version 1.0
  * @created 13-nov.-2023 10:50:19
  */

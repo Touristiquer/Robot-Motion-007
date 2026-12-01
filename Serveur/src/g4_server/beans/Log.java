@@ -23,7 +23,7 @@ import javax.xml.bind.annotation.XmlRootElement;
 
 /**
  *
- * @author benedettir
+ * @author Romain Benedetti
  */
 @Entity
 @Table(name = "t_log")

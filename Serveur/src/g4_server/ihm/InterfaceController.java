@@ -31,7 +31,7 @@ import javafx.stage.WindowEvent;
 
 /**
  *
- * @author benedettir
+ * @author Romain Benedetti
  */
 public class InterfaceController implements Initializable, ItfIhmCtrl {
 

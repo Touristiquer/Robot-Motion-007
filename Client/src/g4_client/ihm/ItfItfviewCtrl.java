@@ -10,7 +10,7 @@ import javafx.scene.image.WritableImage;
 
 /**
  *
- * @author MartinK
+ * @author Kevin Martin
  */
 public interface ItfItfviewCtrl {
     public boolean connect(int port, String ip);

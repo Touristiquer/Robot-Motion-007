@@ -10,7 +10,7 @@ import java.util.Date;
 import java.util.List;
 
 /**
- * @author raposoesilvac
+ * @author Romain Benedetti, Kevin Martin
  * @version 1.0
  * @created 13-nov.-2023 13:34:37
  */

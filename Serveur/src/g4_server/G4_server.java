@@ -8,7 +8,7 @@ import javafx.stage.Stage;
 
 /**
  *
- * @author benedettir
+ * @author Romain Benedetti
  */
 public class G4_server extends Application {
 

@@ -8,7 +8,7 @@ import java.net.*;
  * fournit des méthodes pour envoyer des tableaux d'octets via UDP à l'adresse
  * IP du client avec son port spécifiés.
  *
- * @author benedettir
+ * @author Romain Benedetti
  * @version 1.0
  * @created 13-nov.-2023 10:50:19
  */

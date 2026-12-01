@@ -25,7 +25,7 @@ import javax.xml.bind.annotation.XmlTransient;
 
 /**
  *
- * @author MartinK
+ * @author Kevin Martin
  */
 @Entity
 @Table(name = "t_loguser")

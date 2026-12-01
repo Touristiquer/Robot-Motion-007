@@ -13,7 +13,7 @@ import javafx.scene.image.Image;
 import javafx.scene.image.WritableImage;
 
 /**
- * @author raposoesilvac
+ * @author Romain Benedetti, Kevin Martin
  * @version 1.0
  * @created 13-nov.-2023 10:50:19
  */

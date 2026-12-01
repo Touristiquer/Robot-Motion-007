@@ -15,7 +15,7 @@ import java.util.logging.Logger;
  * la classe Thread pour permettre l'exécution simultanée de plusieurs clients.
  * La communication avec le client se fait via des flux d'entrée et de sortie.
  *
- * @author benedettir
+ * @author Romain Benedetti
  * @version 1.0
  * @created 13-nov.-2023 F10:50:19
  */

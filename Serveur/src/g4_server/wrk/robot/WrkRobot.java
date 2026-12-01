@@ -10,7 +10,7 @@ import g4_server.wrk.Wrk;
  * La classe WrkRobot représente l la communication avec le robot. Elle étend la
  * classe Thread pour permettre l'exécution asynchrone des opérations du robot.
  *
- * @author benedettir
+ * @author Romain Benedetti
  * @version 1.0
  * @created 13-nov.-2023 10:50:19
  */

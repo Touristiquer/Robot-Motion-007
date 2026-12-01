@@ -5,7 +5,7 @@ import javafx.scene.image.WritableImage;
 
 
 /**
- * @author MartinK
+ * @author Kevin Martin
  * @version 1.0
  * @created 13-nov.-2023 13:34:37
  */

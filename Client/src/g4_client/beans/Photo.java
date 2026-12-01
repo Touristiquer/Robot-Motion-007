@@ -24,7 +24,7 @@ import javax.xml.bind.annotation.XmlRootElement;
 
 /**
  *
- * @author MartinK
+ * @author Kevin Martin
  */
 @Entity
 @Table(name = "t_photo")

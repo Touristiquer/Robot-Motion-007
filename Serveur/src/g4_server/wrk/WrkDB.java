@@ -12,7 +12,7 @@ import java.util.List;
  * JPA (Java Persistence API). Elle utilise la classe `WrkDaoJpa` pour effectuer
  * les opérations sur la base de données.
  *
- * @author benedettir
+ * @author Romain Benedetti
  * @version 1.0
  * @created 13-nov.-2023 10:50:19
  */
