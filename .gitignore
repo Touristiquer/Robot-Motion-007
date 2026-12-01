@@ -1,0 +1,18 @@
+# Compilation NetBeans
+build/
+dist/
+nbproject/private/
+*.class
+*.lock
+
+# Librairies (à installer séparément, voir README)
+lib/
+Librairies/
+*.jar
+*.dll
+
+# Système
+desktop.ini
+Thumbs.db
+.DS_Store
+.idea/
