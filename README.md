@@ -4,6 +4,8 @@ Piloter un robot à distance avec les mains : un client Java lit les gestes d'un
 
 Projet de groupe des modules 306 (« Réaliser un petit projet informatique ») et 326 (« Développer et implémenter orienté objets »), École des métiers de Fribourg (EMF), 2023.
 
+> **À propos de ce dépôt** : projet réalisé à deux, Romain Benedetti et Kevin Martin, du début à la fin ; seules les bibliothèques fournies par l'école pour le robot ne sont pas de nous. Le code n'était pas sur GitHub à l'époque : je l'ai importé ici en 2026, en un seul commit, pour que le projet puisse être consulté, puis j'ai mis nos deux noms comme auteurs dans les fichiers.
+
 ## Fonctionnement
 
 - **Identification** : l'utilisateur présente son badge RFID au lecteur Phidget. Le serveur vérifie le badge dans sa base de données avant d'autoriser le pilotage.
